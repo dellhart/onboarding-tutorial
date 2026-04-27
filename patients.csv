@@ -1,0 +1,11 @@
+patient_id,age,sex,diagnosis,systolic_bp,diastolic_bp,glucose,treatment
+P001,58,M,Hypertension,152,95,98,Amlodipine
+P002,43,F,Diabetes,128,82,187,Metformin
+P003,67,M,Hypertension,168,102,105,Losartan
+P004,51,F,Diabetes,135,88,203,Insulin
+P005,72,M,Hypertension,158,97,112,Amlodipine
+P006,39,F,Normal,118,76,92,None
+P007,61,M,Diabetes,142,90,195,Metformin
+P008,55,F,Hypertension,149,93,101,Losartan
+P009,48,M,Normal,122,78,88,None
+P010,65,F,Diabetes,138,86,210,Insulin
